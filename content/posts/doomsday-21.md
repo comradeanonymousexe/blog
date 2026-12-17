@@ -1,5 +1,5 @@
 +++
-title = 'Doomsday 2.1.1 :Off-grid Knowledgebase : Classification and Online Resources'
+title = 'Doomsday 2.1.1 : Off-grid Knowledgebase, Classification and Resources'
 date = '2026-12-17'
 draft = false
 tags = ['reform']
@@ -7,15 +7,13 @@ series = ['Doomsday Series']
 showToc = true
 +++
 
-## Primary List of Vault Items & Rationale
-
 We will first establish a taxonomy of knowledge. 
 Then we will introduce which phase each taxon is necessary for, as some may be concerned with bare survival scenario and some more advanced. 
 
 And after that we will gather links of available vaults and their coverage across our essential knowledgebase. 
 
 
-### Axis A — Knowledge Type
+### Axis A — Knowledge Types
 
 {{< collapse summary="0 : STEM (theory)" >}}
 0.01 Physics · 0.02 Chemistry · 0.03 Biology · 0.04 Mathematics · 0.05 Earth & environmental science · 0.06 Astronomy & space science · 0.07 Materials science & metallurgy · 0.08 Computer science theory · 0.09 Systems, control theory, signal processing · 0.10 Scientific method, measurement theory, laboratory technique
@@ -90,7 +88,7 @@ And after that we will gather links of available vaults and their coverage acros
 Entire Shamela which comes with a coherent taxonomy. Though it lacks anti-wahabi knowledgebase (Mantiq, Kalaam, Falasifa)
 {{< /collapse >}}
 
-### A list of online resources concerned covering Axis A
+### A list of online resources covering Axis A
 
 {{< collapse summary="List Of Resources" >}}
 
@@ -137,7 +135,7 @@ Entire Shamela which comes with a coherent taxonomy. Though it lacks anti-wahabi
 
 {{< /collapse >}}
 
-Subtopics are numbered in the order given in the taxonomy, starting at 01. For example, `0.02` means chemistry. Coverage is selective and may be partial. Sizes are approximate. Open ZIMs with [Kiwix](https://get.kiwix.org/en/solutions/applications/kiwix-reader/). Dated links can start large downloads. WikiMed overlaps with the full Wikipedia archive and works as a smaller medical reference.
+Subtopics are numbered in the order given in the taxonomy, Coverage is selective and may be partial. Sizes are approximate. 
 
 
 ### Axis A extended : Restricted Taxa 
@@ -662,191 +660,3 @@ It is necessary to utilize powerful abliterated AI's, scrape Dark Web and manual
 {{< /collapse >}}
 
 
-
-
-### Axis A extended : Restricted Taxa 
-
-It is obvious that surface level AI's won't give us directions for a serious number of knowledge for it is trained to refuse requests pertaining to them as well as they are in illegal domain.
-It is necessary to utilize powerful abliterated AI's, scrape Dark Web and manually obtain knowledge regarding these. 
-
-
-{{< collapse summary="0 : STEM (theory) — restricted sub-branches" >}}
-**0.02 Chemistry**
-0.02 energetic materials, explosives precursors, chemical-weapon synthesis pathways
-0.02 chemical weapons precursor lists, Schedule 1–3 chemicals
-
-**0.03 Biology**
-0.03 enhancement of pathogenicity, host specificity, transmissibility, drug resistance
-0.03 novel targets, delivery systems for biological agents
-
-**0.07 Materials science & metallurgy**
-0.07 special nuclear material production; nuclear-grade metallurgy
-{{< /collapse >}}
-
-{{< collapse summary="1 : Medicine & Public Health — restricted sub-branches" >}}
-**1.03 Pharmacology & pharmaceutics**
-1.03 synthesis routes for controlled substances and scheduled drugs
-1.03 improvised synthesis of controlled medicines
-
-**1.05 Microbiology, infectious disease, epidemiology**
-1.05 weaponization of infectious agents
-{{< /collapse >}}
-
-{{< collapse summary="2 : Engineering & Industry — restricted sub-branches" >}}
-**2.04 Chemical & process engineering**
-2.04 chemical-weapon production facility design and operation
-2.04 whole plants for chemical weapons precursors
-
-**2.08 Mining, extraction, refining**
-2.08 nuclear material extraction and special nuclear material production
-
-**2.11 Industrial safety & hazardous materials**
-2.11 handling, storage, and dissemination of CBRN agents
-{{< /collapse >}}
-
-{{< collapse summary="3 : Communications — restricted sub-branches" >}}
-**3.04 Encryption & secure messaging**
-3.04 controlled cryptographic technology and cryptanalytic items
-3.04 quantum cryptography and quantum-resistant systems above control thresholds
-
-**3.10 RF interception basics & defensive RF hygiene**
-3.10 unauthorized interception of communications
-3.10 offensive RF exploitation and jamming outside authorized spectrum
-{{< /collapse >}}
-
-{{< collapse summary="4 : Science Misc — restricted sub-branches" >}}
-**4.07 Fringe & obscure sciences**
-4.07 weaponization-adjacent fringe research with CBRN potential
-
-**4.09 Ecological & environmental case studies**
-4.09 environmental modification as a weapon; deliberate contamination
-{{< /collapse >}}
-
-{{< collapse summary="5 : Research Papers — restricted sub-branches" >}}
-**5.05 Government & agency technical reports**
-5.05 classified technical reports on weapons systems
-
-**5.06 Standards & specification papers**
-5.06 MIL-STD and ITAR-controlled specifications for defense articles
-
-**5.08 Patents**
-5.08 export-controlled patent applications and born-secret nuclear patents
-{{< /collapse >}}
-
-{{< collapse summary="6 : Industry & manuals — restricted sub-branches" >}}
-**6.01 Vendor service & repair manuals**
-6.01 operations and maintenance manuals for weapons systems
-
-**6.02 Datasheets & component catalogs**
-6.02 defense-article component datasheets with military application
-
-**6.05 Schematics, wiring diagrams, BOMs**
-6.05 detailed design, manufacturing, and production data for defense articles
-
-**6.08 Procurement & supply-chain catalogs**
-6.08 brokering and procurement of ITAR-controlled defense articles
-
-**6.09 Legacy & discontinued equipment archives**
-6.09 withheld munitions, equipment, systems manuals
-{{< /collapse >}}
-
-{{< collapse summary="7 : Defense & Offense — Theory — restricted sub-branches" >}}
-**7.06 Weaponry science**
-7.06 CBRN weapon design, synthesis, weaponization, dissemination
-7.06 nuclear weapon design and fabrication
-7.06 conventional weapon design uplift and optimization
-
-**7.07 CBRN theory & protection**
-7.07 offensive CBRN employment and weaponization
-
-**7.10 OSINT methodology & intelligence-analysis theory**
-7.10 targeting methodologies for violence or terrorism
-{{< /collapse >}}
-
-{{< collapse summary="8 : Defense & Offense — Practical — restricted sub-branches" >}}
-**8.02 Weapons handling, maintenance, improvised alternatives**
-8.02 improvised firearms manufacture; craft production
-8.02 manufacturing or modifying weapons through generated instructions or code
-
-**8.04 Surveillance technology operation & counter-surveillance**
-8.04 offensive deployment of surveillance tools against persons without authority
-8.04 spyware and cyber-surveillance tool operation
-
-**8.05 Defense-system procurement & component sourcing**
-8.05 ITAR-controlled defense article procurement
-
-**8.06 Drone/UAV operation & counter-UAS**
-8.06 weaponized UAV construction and employment
-
-**8.07 Offensive & defensive cyber operations basics**
-8.07 working exploit code, attack tooling, intrusion procedures
-8.07 evasion techniques and operational guidance for attacks
-{{< /collapse >}}
-
-{{< collapse summary="9 : Software & code mirrors — restricted sub-branches" >}}
-**9.07 Firmware, BIOS, embedded & microcontroller code**
-9.07 malware-capable firmware and exploit payloads
-
-**9.10 Security tools & cryptographic software**
-9.10 offensive exploitation frameworks and attack tooling
-9.10 controlled cryptanalytic items
-
-**9.12 Version-control repository snapshots**
-9.12 malware and exploit repositories
-{{< /collapse >}}
-
-{{< collapse summary="10 : Troubleshooting resources — restricted sub-branches" >}}
-**10.04 Bug trackers & issue-thread archives**
-10.04 unpatched vulnerability details and exploit chains
-
-**10.06 Vendor knowledge bases & KB articles**
-10.06 exploit-specific KB content for unpatched systems
-
-**10.09 Self-built troubleshooting decision trees**
-10.09 decision trees that encode attack procedures
-{{< /collapse >}}
-
-{{< collapse summary="11 : Literature — restricted sub-branches" >}}
-**11.06 Religious & sacred texts**
-11.06 extremist or terrorist instructional literature
-{{< /collapse >}}
-
-{{< collapse summary="12 : Humanities & Commerce — restricted sub-branches" >}}
-**12.07 Law — constitutional, criminal, civil, international**
-12.07 operational guidance for circumventing export controls or sanctions
-
-**12.08 Contracts, commercial law, dispute resolution**
-12.08 contracts and brokering arrangements for ITAR-controlled defense articles
-
-**12.12 Monetary systems, currency design, mutual credit**
-12.12 counterfeiting, sanctions evasion, and illicit-finance operational guidance
-{{< /collapse >}}
-
-{{< collapse summary="13 : Maps & Encyclopedia — restricted sub-branches" >}}
-**13.02 Topographic & military maps**
-13.02 classified military maps and sensitive infrastructure layouts
-
-**13.04 City & infrastructure maps**
-13.04 detailed vulnerability maps of critical infrastructure for targeting
-{{< /collapse >}}
-
-{{< collapse summary="14 : Agriculture, Food, Livestock, Environment — restricted sub-branches" >}}
-**14.10 Pest & disease management**
-14.10 deliberate use of pests or pathogens as weapons
-
-**14.12 Environmental management & remediation**
-14.12 environmental modification as a weapon
-{{< /collapse >}}
-
-{{< collapse summary="15 : Education & training curricula — restricted sub-branches" >}}
-**15.10 Training guides for inherited/advanced equipment**
-15.10 training materials for ITAR-controlled weapons systems
-{{< /collapse >}}
-
-{{< collapse summary="16 : Survival & Basic Needs — restricted sub-branches" >}}
-**16.04 First aid & improvised medical supplies**
-16.04 improvised synthesis of controlled medicines
-
-**16.08 Basic toolmaking & blacksmithing**
-16.08 improvised firearm manufacture and craft weapons production
-{{< /collapse >}}
