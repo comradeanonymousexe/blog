@@ -7,35 +7,37 @@ series = ['Doomsday Series']
 +++
 
 
-Who is there to write to? I address myself, my self. The very inner core - what constitutes me - to him. I pray that you hear me. I have lost you as I have lost the truths. Nothing is more agonizing than the physique trying to live on without it's soul. There is a dark empty hole to the left of my chest what does not fill, I tried everything in the fridge and everything in the server, everything there is to indulge in and I felt emptier. 
+Who is there to write to? I address myself, my self. The very inner kernel - who constitutes me - to him. I pray that you hear me. I have lost you as I have lost the truths. Nothing is more agonizing than the physique trying to live on without its soul. There is a dark empty hole to the left of my chest what does not fill, I tried everything in the fridge and everything in the server, everything there is to indulge in and I felt emptier. 
 
-But I have been carrying on - however I struggle - the light we once saw.
-Once upon a glorious sunny day, when I were you and Gabriel flew us over the tamed sea, naive me felt like the King of the world this is too easy, barren lands over the horizons were entitled to me. You will go there and farm, he said, you will gather and rehabilititate seventy thousand endangered birds and flowers said. Naive me felt this was too easy. 
-You were young, I had found you not many moons set since, you were me, but I did not nurture you. I relied on me not you, so you left, so left the group of angels, so I fell from the wings of Gabriel. Vanished the direction of land and the sea so tame in the presence of mighty emissaries of the lord shown its true color, it had no colors but darkness. 
-You wouldn't know - and how would you, you are too noble - that how the restlessness of dark ocean is like to he whom swimming was never taught to. He who seen good days, O misery! He who was taken to the palace then was left again in the slum, O misery!  It's cold in the ocean, It's freezing. I am suffocating, I cannot breathe. There is no log nearby to grab. The sky, I remember it was blue, it is all terrifying dark now, I cannot see anything, I used up all my energies. I die drowning fourteen times a day but was cursed with eternal life. 
+But I have been carrying on - however I struggle - what we once witnessed.
+Once upon a glorious sunny day, when I were you and Gabriel flew us over the tamed sea, naive me felt like the King of the world this is too easy, barren lands over the horizons were entitled to me. You will go there and farm, he said, you will gather and rehabilititate seventy thousand endangered birds and flowers he said.  
+I had found you not many moons set since, I did not nurture you. I relied on me not you, so you left, so left the angels, so I fell from the wings of Gabriel. Vanished the sight of land and the sea so tame in the presence of the mighty emissaries of Lord shown its true color, it had no colors but darkness. 
+You wouldn't know - and how would you, you are too noble - that how the restlessness of dark ocean is like to he whom swimming was never taught to. He who seen good days, he who was taken to the palace then was left again in the slum, O misery!  It's cold in the ocean, It's freezing. I am suffocating, I cannot breathe. There is no log nearby to grab. The sky, I remember it was blue, it is all terrifying dark now, I cannot see anything, I used up all my energies. I die drowning fourteen times a day but was cursed with eternal life. 
 But the light I was talking about, last time we saw together, I have been carrying that across my deaths. The lands are somewhere, I have to get there. Get some warmth. Catch my breathe. Then farm. I have forgotten none of it. They make me sigh before I die. 
 
 
-Okay so, listen, won't make much sense, I am not sure too, but I am gathering pieaces. I hope they will complete the Jigsaw one day. 
-So I see that the clash of civilization is inevitable. 
+Okay, listen, won't make much sense, However unsure, I am gathering pieces. I hope they will complete the Jigsaw one day.
+
+I see that the clash of civilization is inevitable. 
 And that I am in the subjugated side, dependant side. 
 We can barely keep a fight. 
 
-On our daily basis, we are nothing but parasite on them. 
+On our daily basis, we are nothing but parasites to them. 
 They made us. 
 
+===========
 - Thingking & intellectual paradigm
 - Utilitarian paradigm
 
 Human operates on these two basis as far I have gathered. 
 We think and rationalize like them, subsequently forms our ethics, governance  and culture. That is the intellectual paradigm and it's consequences. 
-We are also dependant to them to make our life easier, on the utilitiarian paradigm. Subsequently forms our consumption, economics and instruments. 
-These two again are intertwined. I can get rid of the first, but I will end up to there through the passage of the second anyway. 
+We are also dependant to them to make our daily life easier, on the utility paradigm. Subsequently forms our consumption, economics and instruments. 
+These two again are intertwined. I can get rid of the first, but I will end up there through the passage of the second anyway. 
 
 As long as we are dependant on the utilities they provide to us, we cannot escape the underlying designs of the utilities that presumes the intellectual paradigm in the first place. 
 
-But it's true too that getting rid of the second is the easiest in absolute sense whereas getting rid of the first "sounds" easier in the relative sense. I just need to rationalize to deconstruct the first. Whereas the second is concerned with technology, do you understand me?
-Owning the knowledge base for the technology necessitates progression in empirical research. But I say, let's think them like Immaterial aspect and Material aspect. Technology is material. It itself is not bad or good. It's architecture and the lenience it creates can be bad or good. That depends on it's creators. If we take the technology and eviscerate it from the pollutions of it's former creators, it will be sanitized. There is however a dependency of comprehending the intellectual paradigm underneath it to properly be able to eviscerate it the right way. So in the end I see - the step by step progression must progress in a sandwich way. 
+But it's true too that getting rid of the second is the easiest in absolute sense whereas getting rid of the first sounds easier in the relative sense. One merely needs to rationalize to deconstruct the first, it's a sedentary job. Whereas the second is concerned with technology, owning the knowledgebase for the technology necessitates progression in empirical research
+But I say, let's think them like Immaterial and Material aspect. Technology is material. It itself is not bad or good. It's architecture and the lenience it creates can be bad or good. That depends on its creators. If we take the technology and eviscerate it from the pollutions of its former creators, it will be sanitized. There is however a dependency of comprehending the intellectual paradigm underneath it to properly be able to eviscerate it the right way. So in the end I see - the step by step progression must progress in a sandwich way. 
 You cannot first get rid of the first then the second, or vice versa. You first need to pick a piece of the first, make adjacent change to the second, take the resulting effect from the second apply it to the first and further progress and plug back in the results. 
 
 The open source practices will come handy to us. 
@@ -50,7 +52,7 @@ Under this headline let me gather some FOSS knowledgebase vaults - on a separate
 ### Asymmetric Resilience 
 
 
-*The following extensive list was prepared by deepseek, my personal curation on these matters will be discussed in coming Doomsday 2.1 and onwards*
+*The following extensive list was prepared by deepseek, my personal curation on these will be discussed in coming Doomsday 2.1 and onwards*
 
 Base Offline Libraries 
 
