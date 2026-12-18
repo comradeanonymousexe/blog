@@ -12,6 +12,22 @@ tags = ['tag1', 'tag2']
 
 > Blockquote
 
+
++++
+title = 'encrypted'
+date = '2026-11-27'
+draft = true
+tags = ['tag1', 'tag2']
++++
+
+## encrypted
+### encrypted
+
+**encrypted**, *encrypted*, ~~encrypted~~, encrypted[^1].
+
+> encrypted
+
+
 - Bullet item
 1. Numbered item
 

@@ -9,7 +9,7 @@ params:
   DateFormat: "January 2, 2006"
   disableThemeToggle: true
 
-  ShowReadingTime: true
+  ShowReadingTime: false
   ShowShareButtons: false
   ShowPostNavLinks: false
   ShowBreadCrumbs: false
@@ -20,8 +20,8 @@ params:
   disableSpecial1stPost: false
   disableScrollToTop: false
   comments: false
-  hidemeta: false
-  hideSummary: false
+  hidemeta: true
+  hideSummary: true
   showtoc: false
   tocopen: false
 
