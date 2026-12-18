@@ -1,7 +1,7 @@
 +++
 title = 'PaperMod Full Styling & Shortcode Reference'
 date = '2026-11-27T04:05:00+06:00'
-draft = true
+draft = false
 
 # --- Taxonomy & Navigation ---
 tags = ['tag1', 'tag2']
