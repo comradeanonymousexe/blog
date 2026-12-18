@@ -31,7 +31,7 @@ params:
   profileMode:
     enabled: false
     title: ThoughtDrafts
-    subtitle: "Mahdi\'s Personal Blog"
+    subtitle: "Mahdi's Personal Blog"
     buttons:
       - name: Posts
         url: posts
